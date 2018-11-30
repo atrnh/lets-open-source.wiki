@@ -21,7 +21,7 @@ If you don't see the `help wanted` label on an issue *and* no one has assigned t
 
 The `help wanted` label is for signalling that you'd like *additional* collaborators on an issue. Maybe you've assigned yourself to an issue and you're too busy to finish it. Throw the `help wanted` label on there!
 
-**If someone has already assigned themselves to an issue, do not work on that issue without their consent.**
+**If someone has already committed to working on an issue, do not work on that issue without their consent.**
 
 ### What do `not code` and `python` mean?
 `not code` gives people who
