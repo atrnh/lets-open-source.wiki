@@ -1,3 +1,8 @@
+# We need help
+- Help us by filing bugs and requesting features. There are *lots* of things that can/should be
+  added to this project that I haven't had time to file yet 😞 
+- If you want to work on an issue, [go ahead](https://github.com/atrnh/lets-open-source/issues) and assign it to yourself!!!
+
 # About
 This was created for Open Source Day at [Hackbright Academy](https://hackbrightacademy.com).
 However, you don't have to be a Hackbrighter to contribute! You don't even have to be new to
